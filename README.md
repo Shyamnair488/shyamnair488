@@ -18,10 +18,10 @@
 </div>
 
 <!--START_SECTION:spotlight-->
-> 🎯 **Repo of the day:** [docker-compose-project-python-flask](https://github.com/Shyamnair488/docker-compose-project-python-flask)  
-> <sub>Python · ★ 0 · updated 2mo ago</sub>
+> 🎯 **Repo of the day:** [QuickLoan-AWS-Project](https://github.com/Shyamnair488/QuickLoan-AWS-Project)  
+> <sub>HTML · ★ 0 · updated 3mo ago</sub>
 >
-> 💭 *Talk is cheap. Show me the code.*
+> 💭 *Done is better than perfect, but shipped is better than done.*
 <!--END_SECTION:spotlight-->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -97,8 +97,8 @@
 |:--|:--|:--:|:--:|:--:|
 | [**Private-Video-Call**](https://github.com/Shyamnair488/Private-Video-Call) | — | JavaScript | 0 | 2w ago |
 | [**Terraform-villa-haven-ec2**](https://github.com/Shyamnair488/Terraform-villa-haven-ec2) | — | HCL | 0 | 2w ago |
-| [**Terraform-EKS-Nginx**](https://github.com/Shyamnair488/Terraform-EKS-Nginx) | — | HCL | 0 | 2w ago |
-| [**Terraform-EC2-Variables-Output**](https://github.com/Shyamnair488/Terraform-EC2-Variables-Output) | — | HCL | 0 | 2w ago |
+| [**Terraform-EKS-Nginx**](https://github.com/Shyamnair488/Terraform-EKS-Nginx) | — | HCL | 0 | 3w ago |
+| [**Terraform-EC2-Variables-Output**](https://github.com/Shyamnair488/Terraform-EC2-Variables-Output) | — | HCL | 0 | 3w ago |
 | [**Kubernetes-Mastery-From-Zero-to-Advanced**](https://github.com/Shyamnair488/Kubernetes-Mastery-From-Zero-to-Advanced) | — | Shell | 0 | 3w ago |
 | [**argocd-app**](https://github.com/Shyamnair488/argocd-app) | — | Shell | 0 | 3w ago |
 <!--END_SECTION:recent-repos-->
@@ -106,14 +106,14 @@
 ### 📡 Latest Activity
 
 <!--START_SECTION:activity-->
-- 🍴 Forked [astorfi/lip-reading-deeplearning](https://github.com/astorfi/lip-reading-deeplearning) · <sub>3d ago</sub>
-- 🍴 Forked [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) · <sub>5d ago</sub>
+- 🍴 Forked [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) · <sub>today</sub>
+- 🍴 Forked [astorfi/lip-reading-deeplearning](https://github.com/astorfi/lip-reading-deeplearning) · <sub>4d ago</sub>
+- 🍴 Forked [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) · <sub>6d ago</sub>
 - 🌍 Open-sourced [Shyamnair488/excel-intelligence-studio](https://github.com/Shyamnair488/excel-intelligence-studio) · <sub>6mo ago</sub>
 - 🌍 Open-sourced [Shyamnair488/certificate-crafter](https://github.com/Shyamnair488/certificate-crafter) · <sub>3mo ago</sub>
 - 🌍 Open-sourced [Shyamnair488/Kubernetes-Mastery-From-Zero-to-Advanced](https://github.com/Shyamnair488/Kubernetes-Mastery-From-Zero-to-Advanced) · <sub>3w ago</sub>
-- 🌍 Open-sourced [Shyamnair488/Terraform-EC2-Variables-Output](https://github.com/Shyamnair488/Terraform-EC2-Variables-Output) · <sub>2w ago</sub>
-- 🌍 Open-sourced [Shyamnair488/Terraform-EKS-Nginx](https://github.com/Shyamnair488/Terraform-EKS-Nginx) · <sub>2w ago</sub>
-- 🌍 Open-sourced [Shyamnair488/Terraform-villa-haven-ec2](https://github.com/Shyamnair488/Terraform-villa-haven-ec2) · <sub>2w ago</sub>
+- 🌍 Open-sourced [Shyamnair488/Terraform-EC2-Variables-Output](https://github.com/Shyamnair488/Terraform-EC2-Variables-Output) · <sub>3w ago</sub>
+- 🌍 Open-sourced [Shyamnair488/Terraform-EKS-Nginx](https://github.com/Shyamnair488/Terraform-EKS-Nginx) · <sub>3w ago</sub>
 <!--END_SECTION:activity-->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -284,7 +284,7 @@
 </details>
 
 <details>
-<summary><b>Other</b> &nbsp;<sub>(47)</sub></summary>
+<summary><b>Other</b> &nbsp;<sub>(48)</sub></summary>
 
 - [phonebox](https://github.com/Shyamnair488/phonebox) 🍴 — Turn an old Android phone into a customizable desk panel and touch control deck…
 - [craft-anything](https://github.com/Shyamnair488/craft-anything) 🍴 — Craft Anything: understand how any software works, and craft your own.
@@ -305,6 +305,7 @@
 - [MiroFish](https://github.com/Shyamnair488/MiroFish) 🍴 — A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智…
 - [Git-Advanced-Commands](https://github.com/Shyamnair488/Git-Advanced-Commands) 🍴 — 22-07-2026 / AWS DevOps / Git Advanced Commands
 - [linkedin-skills](https://github.com/Shyamnair488/linkedin-skills) 🍴 — Claude skills for LinkedIn. 11 Claude Code and Codex skills that write human-so…
+- [DevOps-Projects](https://github.com/Shyamnair488/DevOps-Projects) 🍴 — 🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Cov…
 - [MinecraftForge](https://github.com/Shyamnair488/MinecraftForge) 🍴 — Modifications to the Minecraft base files to assist in compatibility between mo…
 - [ultronmain](https://github.com/Shyamnair488/ultronmain) 🍴 — ultron main
 - [QuickLoan-Highly-Available-Loan-Application-Deployment-on-AWS](https://github.com/Shyamnair488/QuickLoan-Highly-Available-Loan-Application-Deployment-on-AWS) 🍴 — The objective of this project was to deploy a multi-tier Loan Application on AW…
@@ -353,7 +354,7 @@ I'm open to **internships, freelance work and collaborations** in full stack dev
 <br/><br/>
 
 <!--START_SECTION:updated-->
-<sub>🤖 Auto-generated by GitHub Actions · last refreshed <b>07 Dec 2026, 08:24 UTC</b></sub>
+<sub>🤖 Auto-generated by GitHub Actions · last refreshed <b>08 Dec 2026, 02:10 UTC</b></sub>
 <!--END_SECTION:updated-->
 
 </div>

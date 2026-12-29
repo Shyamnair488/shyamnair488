@@ -18,8 +18,8 @@
 </div>
 
 <!--START_SECTION:spotlight-->
-> 🎯 **Repo of the day:** [Infinity-Snap-for-Google-Meet](https://github.com/Shyamnair488/Infinity-Snap-for-Google-Meet)  
-> <sub>JavaScript · ★ 0 · updated 2mo ago</sub>
+> 🎯 **Repo of the day:** [villa-haven-book](https://github.com/Shyamnair488/villa-haven-book)  
+> <sub>TypeScript · ★ 0 · updated 6mo ago</sub>
 >
 > 💭 *First, solve the problem. Then, write the code.*
 <!--END_SECTION:spotlight-->
@@ -95,25 +95,25 @@
 <!--START_SECTION:recent-repos-->
 | 📦 Repository | 💬 About | 🧪 Language | ⭐ | 🕒 Last push |
 |:--|:--|:--:|:--:|:--:|
-| [**Appointment-booking-My-Studio**](https://github.com/Shyamnair488/Appointment-booking-My-Studio) | — | JavaScript | 0 | today |
-| [**TestAWS**](https://github.com/Shyamnair488/TestAWS) | — | HCL | 0 | 2d ago |
-| [**python-jenkins-sonarqube**](https://github.com/Shyamnair488/python-jenkins-sonarqube) | — | Python | 0 | 12d ago |
+| [**Appointment-booking-My-Studio-V2**](https://github.com/Shyamnair488/Appointment-booking-My-Studio-V2) | — | JavaScript | 0 | today |
+| [**Appointment-booking-My-Studio**](https://github.com/Shyamnair488/Appointment-booking-My-Studio) | — | JavaScript | 0 | 1d ago |
+| [**TestAWS**](https://github.com/Shyamnair488/TestAWS) | — | HCL | 0 | 3d ago |
+| [**python-jenkins-sonarqube**](https://github.com/Shyamnair488/python-jenkins-sonarqube) | — | Python | 0 | 13d ago |
 | [**aws-devops-server**](https://github.com/Shyamnair488/aws-devops-server) | — | Shell | 0 | 2w ago |
 | [**Terraform_Zero_To-Hero**](https://github.com/Shyamnair488/Terraform_Zero_To-Hero) | — | HCL | 0 | 4w ago |
-| [**Private-Video-Call**](https://github.com/Shyamnair488/Private-Video-Call) | — | JavaScript | 0 | 5w ago |
 <!--END_SECTION:recent-repos-->
 
 ### 📡 Latest Activity
 
 <!--START_SECTION:activity-->
-- ⬆️ Pushed to [Shyamnair488/Appointment-booking-My-Studio](https://github.com/Shyamnair488/Appointment-booking-My-Studio) · <sub>today</sub>
-- 🆕 Created branch in [Shyamnair488/Appointment-booking-My-Studio](https://github.com/Shyamnair488/Appointment-booking-My-Studio) · <sub>today</sub>
-- 🆕 Created branch in [Shyamnair488/TestAWS](https://github.com/Shyamnair488/TestAWS) · <sub>2d ago</sub>
-- 🍴 Forked [atulkamble/IIT](https://github.com/atulkamble/IIT) · <sub>2d ago</sub>
+- ⬆️ Pushed to [Shyamnair488/Appointment-booking-My-Studio](https://github.com/Shyamnair488/Appointment-booking-My-Studio) · <sub>1d ago</sub>
+- 🆕 Created branch in [Shyamnair488/Appointment-booking-My-Studio](https://github.com/Shyamnair488/Appointment-booking-My-Studio) · <sub>1d ago</sub>
+- 🆕 Created branch in [Shyamnair488/TestAWS](https://github.com/Shyamnair488/TestAWS) · <sub>3d ago</sub>
+- 🍴 Forked [atulkamble/IIT](https://github.com/atulkamble/IIT) · <sub>3d ago</sub>
 - 🆕 Created branch in [Shyamnair488/opensky](https://github.com/Shyamnair488/opensky) · <sub>11d ago</sub>
 - 🔀 Opened a pull request in [saadkamal/opensky](https://github.com/saadkamal/opensky) · <sub>11d ago</sub>
 - 🍴 Forked [saadkamal/opensky](https://github.com/saadkamal/opensky) · <sub>11d ago</sub>
-- ⬆️ Pushed to [Shyamnair488/python-jenkins-sonarqube](https://github.com/Shyamnair488/python-jenkins-sonarqube) · <sub>12d ago</sub>
+- ⬆️ Pushed to [Shyamnair488/python-jenkins-sonarqube](https://github.com/Shyamnair488/python-jenkins-sonarqube) · <sub>13d ago</sub>
 <!--END_SECTION:activity-->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -188,6 +188,27 @@
 </details>
 
 <details>
+<summary><b>JavaScript</b> &nbsp;<sub>(15)</sub></summary>
+
+- [Appointment-booking-My-Studio-V2](https://github.com/Shyamnair488/Appointment-booking-My-Studio-V2)
+- [Appointment-booking-My-Studio](https://github.com/Shyamnair488/Appointment-booking-My-Studio)
+- [Private-Video-Call](https://github.com/Shyamnair488/Private-Video-Call)
+- [Infinity-Snap-for-Google-Meet](https://github.com/Shyamnair488/Infinity-Snap-for-Google-Meet)
+- [certificate-crafter](https://github.com/Shyamnair488/certificate-crafter)
+- [Docker-Zero-to-Hero](https://github.com/Shyamnair488/Docker-Zero-to-Hero)
+- [barber-booking-AWS-MinorProject2](https://github.com/Shyamnair488/barber-booking-AWS-MinorProject2)
+- [Housie-HTML-Website](https://github.com/Shyamnair488/Housie-HTML-Website) — Housie HTML Website · [🔴 live](https://housie-html-website.vercel.app)
+- [SUN](https://github.com/Shyamnair488/SUN) · [🔴 live](https://sun-fawn-alpha.vercel.app)
+- [Book-My-Farm-Collection-server](https://github.com/Shyamnair488/Book-My-Farm-Collection-server)
+- [Email-Js](https://github.com/Shyamnair488/Email-Js)
+- [React-SS-Infotech-](https://github.com/Shyamnair488/React-SS-Infotech-)
+- [JS-Practice-](https://github.com/Shyamnair488/JS-Practice-)
+- [SET-UP-TAILWIND-CSS](https://github.com/Shyamnair488/SET-UP-TAILWIND-CSS)
+- [Weather-Website](https://github.com/Shyamnair488/Weather-Website)
+
+</details>
+
+<details>
 <summary><b>Python</b> &nbsp;<sub>(15)</sub></summary>
 
 - [python-jenkins-sonarqube](https://github.com/Shyamnair488/python-jenkins-sonarqube)
@@ -205,26 +226,6 @@
 - [Virtual-Hand-Mouse](https://github.com/Shyamnair488/Virtual-Hand-Mouse)
 - [AI-Friday-Companion](https://github.com/Shyamnair488/AI-Friday-Companion) — Welcome to AI-Friday-Companion, your intelligent AI assistant! Engage in seamle…
 - [Alarm_Clock](https://github.com/Shyamnair488/Alarm_Clock)
-
-</details>
-
-<details>
-<summary><b>JavaScript</b> &nbsp;<sub>(14)</sub></summary>
-
-- [Appointment-booking-My-Studio](https://github.com/Shyamnair488/Appointment-booking-My-Studio)
-- [Private-Video-Call](https://github.com/Shyamnair488/Private-Video-Call)
-- [Infinity-Snap-for-Google-Meet](https://github.com/Shyamnair488/Infinity-Snap-for-Google-Meet)
-- [certificate-crafter](https://github.com/Shyamnair488/certificate-crafter)
-- [Docker-Zero-to-Hero](https://github.com/Shyamnair488/Docker-Zero-to-Hero)
-- [barber-booking-AWS-MinorProject2](https://github.com/Shyamnair488/barber-booking-AWS-MinorProject2)
-- [Housie-HTML-Website](https://github.com/Shyamnair488/Housie-HTML-Website) — Housie HTML Website · [🔴 live](https://housie-html-website.vercel.app)
-- [SUN](https://github.com/Shyamnair488/SUN) · [🔴 live](https://sun-fawn-alpha.vercel.app)
-- [Book-My-Farm-Collection-server](https://github.com/Shyamnair488/Book-My-Farm-Collection-server)
-- [Email-Js](https://github.com/Shyamnair488/Email-Js)
-- [React-SS-Infotech-](https://github.com/Shyamnair488/React-SS-Infotech-)
-- [JS-Practice-](https://github.com/Shyamnair488/JS-Practice-)
-- [SET-UP-TAILWIND-CSS](https://github.com/Shyamnair488/SET-UP-TAILWIND-CSS)
-- [Weather-Website](https://github.com/Shyamnair488/Weather-Website)
 
 </details>
 
@@ -363,7 +364,7 @@ I'm open to **internships, freelance work and collaborations** in full stack dev
 <br/><br/>
 
 <!--START_SECTION:updated-->
-<sub>🤖 Auto-generated by GitHub Actions · last refreshed <b>29 Dec 2026, 07:16 UTC</b></sub>
+<sub>🤖 Auto-generated by GitHub Actions · last refreshed <b>29 Dec 2026, 20:03 UTC</b></sub>
 <!--END_SECTION:updated-->
 
 </div>
